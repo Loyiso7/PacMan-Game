@@ -2,12 +2,6 @@
 
 A classic **Pac-Man** clone built with **Java Swing**. Navigate the maze, collect pellets, avoid ghosts, and try to get the highest score!
 
-![Java](https://img.shields.io/badge/Java-17+-orange?logo=openjdk)
-![Maven](https://img.shields.io/badge/Maven-Project-blue?logo=apachemaven)
-![License](https://img.shields.io/badge/License-MIT-green)
-
----
-
 ## Features
 
 - Classic Pac-Man gameplay
