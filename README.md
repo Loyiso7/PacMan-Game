@@ -1,4 +1,4 @@
-# Pac-Man Game 🎮
+# Pac-Man Game
 
 A classic **Pac-Man** clone built with **Java Swing**. Navigate the maze, collect pellets, avoid ghosts, and try to get the highest score!
 
@@ -117,11 +117,6 @@ java -cp out com.mycompany.pacman.PacMan
 
 ## Author
 
-**Loyis**  
+**Loyiso Xalisa**  
 Created as a personal project to practice Java Swing, game loops, collision detection, and object-oriented design.
 
----
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
